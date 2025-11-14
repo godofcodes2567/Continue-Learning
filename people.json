@@ -1,0 +1,23 @@
+[   {
+        "name":"Testimony",
+        "age":20,
+        "IsEmployed": true
+    },
+
+    {
+        "name":"Marvelous",
+        "age":16,
+        "IsEmployed": true
+    },
+
+    {
+        "name":"Olorunfemi",
+        "age":22,
+        "IsEmployed": true
+    },
+    {
+        "name":"John",
+        "age":18,
+        "IsEmployed": true
+    }
+]

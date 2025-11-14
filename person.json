@@ -1,0 +1,7 @@
+{
+    "name":"Testimony",
+    "age":20,
+    "Occupation": ["Blockchain-developer","Farmer"],
+    "hobbies": ["reading","chess","math"],
+    "IsEmployed": true
+}

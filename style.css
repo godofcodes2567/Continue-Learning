@@ -1,0 +1,78 @@
+#resultShuffle{
+    display:flex;
+    flex-wrap: wrap;
+    gap:8px;
+    margin-top:20px;
+}
+#resultShuffle img{
+    width: 60px;
+    height: auto;
+}
+#smiles{
+    background-color:lightseagreen;
+    width:300px;
+    height:300px;
+    font-weight:bold;
+    font-size:4.5rem;
+    display:flex;
+    justify-items:center;
+    text-align: center;
+    align-items:center;
+}
+#myBtn{
+    font-size:4rem;
+}
+#gameBoy{
+    background-color:lightblue;
+    width:200px;
+    height:200px;
+    font-size:7.5rem;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    position:relative;
+}
+#myHide{
+    font-size:3rem;
+}
+
+.myButtons{
+    font-size:4rem;
+    margin:10px;
+    padding: 10px 15px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    background-color:hsla(216, 100%, 50%, 0.66);
+
+}
+#reusedClass{
+    font-size:5rem;
+    color:red;
+}
+#classBtn{
+    font-size:4rem;
+    margin:10px 15px;
+    padding:20px;
+    border:none;
+    border-radius:10px;
+}
+.enabled{
+    background-color:hsla(224, 100%, 50%, 0.518);
+    color:white;
+}
+.hover{
+    box-shadow:2px 3px 10px hsla(0, 0%, 0%, 0.242);
+    font-weight:bold;
+}
+.disabled{
+    background-color:hsla(0, 0%, 50%, 0.416);
+    color:rgba(6, 6, 186, 0.295);
+}
+.MyButtons{
+    font-size:4rem;
+    margin:10px 15px;
+    padding:20px;
+    border:none;
+    border-radius:10px;
+}
